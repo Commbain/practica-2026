@@ -1,0 +1,37 @@
+.h1__separator {
+  color: $light-color;
+  @include flex-all-center;
+  font-weight: bold;
+}
+.main__content {
+  @include flex-all-center;
+  gap: 15%;
+  border-bottom: 2px solid #ffffff;
+  padding-bottom: 4%;
+  margin-bottom: 20px;
+  &-img {
+    gap: 0;
+    @include flex;
+    @include tablet{
+      @include flex-all-center;
+    }
+    @include mobile{
+      max-width: 50%;
+      @include flex-all-sb;
+    }
+  }
+  &-text {
+    max-width: 40%;
+    color: $light-color;
+    font-size: 26px;
+    @include tablet{
+      text-wrap: wrap;
+      flex: none;
+      max-width: 100%;
+      text-align: center;
+    }
+  }
+  @include tablet{
+    display: block;
+  }
+}
