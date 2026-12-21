@@ -1,3 +1,9 @@
+.main {
+  margin-top: 8%;
+  @include mobile{
+    margin-top: 20%;
+  }
+}
 .h1__separator {
   color: $light-color;
   @include flex-all-center;
@@ -6,7 +12,7 @@
 .main__content {
   @include flex-all-center;
   gap: 15%;
-  border-bottom: 2px solid #ffffff;
+  border-bottom: 2px solid $dividerColor;
   padding-bottom: 4%;
   margin-bottom: 20px;
   &-img {

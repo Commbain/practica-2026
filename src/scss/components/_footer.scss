@@ -1,7 +1,7 @@
 .footer{
   position: absolute;
-  top: 120%; // снесите его нахер
-  width: 100%;
+  padding: 5px 0;
+  min-width: 100%;
   background-color: black;
   height: auto;
   .container  {
@@ -12,4 +12,7 @@
     color: $light-color;
     font-size: 18px;
   }
+  @include mobile{
+      text-align: center;
+    }
 }
