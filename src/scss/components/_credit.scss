@@ -1,0 +1,9 @@
+.credit__content{
+  @include flex-all-center;
+  &-text {
+    max-width: 60%;
+    color: $light-color;
+    font-size: 26px;
+    text-align: center;
+  }
+}
