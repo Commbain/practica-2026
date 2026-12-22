@@ -1,10 +1,11 @@
+.themes {
+  background-image: url('../img/bgLeaf.png');
+}
 .themes__content-cards {
   @include flex;
+  @include dividerSet-down;
   align-items: stretch;
   justify-content: space-evenly;
-  margin-bottom: 4%;
-  border-bottom: 2px solid $dividerColor;
-  padding-bottom: 4%;
   gap: 4%;
   @include tablet{
     flex-direction: column;
@@ -76,6 +77,11 @@
   }
 }
 .themes__content-fullDesc {
-  border-bottom: 2px solid $dividerColor;
-  padding-bottom: 4%;
+  @include dividerSet-down;
+}
+.cardFull {
+  border: 4px solid black;
+  border-radius: $border;
+  padding: $border;
+  gap: 15px;
 }

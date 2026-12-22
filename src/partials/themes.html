@@ -1,47 +1,36 @@
-<div class="container container__cards">
-  <h1 class="h1__separator" id="themes">Темы</h1>
-  <div class="themes__content">
-    <div class="themes__content-cards">
-      <div class="card card-One">
-        <div class="card__text">
-          <h1 class="card__text-titleBox">Откуда растут корни?</h1>
-          <h2>История зарождения и <br> происхождения такого <br> напитка как чай</h2>
+<div class="themes">
+    <div class="container container__cards">
+    <h1 class="h1__separator" id="themes">Темы</h1>
+    <div class="themes__content">
+      <div class="themes__content-cards">
+        <div class="card card-One">
+          <div class="card__text">
+            <h1 class="card__text-titleBox">Откуда растут корни?</h1>
+            <h2>История зарождения и <br> происхождения такого <br> напитка как чай</h2>
+          </div>
+          <button class="card__btn">
+            Читать далее →
+          </button>
         </div>
-        <button class="card__btn">
-          Читать далее →
-        </button>
-      </div>
-      <div class="card card-Two">
-        <div class="card__text">
-          <h1 class="card__text-titleBox">Как правильно распивать?</h1>
-          <h2>Какие существуют различные <br> традиции употребления чая в <br> разных странах?</h2>
+        <div class="card card-Two">
+          <div class="card__text">
+            <h1 class="card__text-titleBox">Как правильно распивать?</h1>
+            <h2>Какие существуют различные <br> традиции употребления чая в <br> разных странах?</h2>
+          </div>
+          <button class="card__btn">Читать далее →</button>
         </div>
-        <button class="card__btn">Читать далее →</button>
-      </div>
-      <div class="card card-Three">
-        <div class="card__text">
-          <h1 class="card__text-titleBox">...Есть парочка вариантов</h1>
-          <h2>А также парочка вариантов, <br> которые мы хотели-бы <br> предложить ВАМ</h2>
+        <div class="card card-Three">
+          <div class="card__text">
+            <h1 class="card__text-titleBox">...Есть парочка вариантов</h1>
+            <h2>А также парочка вариантов, <br> которые мы хотели-бы <br> предложить ВАМ</h2>
+          </div>
+          <button class="card__btn">
+            Читать далее →
+          </button>
         </div>
-        <button class="card__btn">
-          Читать далее →
-        </button>
       </div>
-    </div>
-    <div class="themes__content-fullDesc">
-      <div class="cardFull card-OneDesc">
-        <h1>Откуда растут корни?</h1>
-        <p>История зарождения и происхождения такого напитка как чай</p>
-        <p>История чая начинается в Китае. Прежде чем <br> стать повседневным напитком во многих странах, чай успел обрасти легендами и стать темой одного из первых трактатов о приготовлении напитка.</p>
-      </div>
-      <div class="cardFull card-TwoDesc">
-        <h1>Как правильно распивать?</h1>
-        <p>Какие существуют различные традиции употребления чая в разных странах?</p>
-      </div>
-      <div class="cardFull card-ThreeDesc">
-        <h1>...Есть парочка вариантов</h1>
-        <p>А также парочка вариантов, которые мы хотели-бы предложить ВАМ. Это не реклама и не коммерческое предложение — скорее небольшая подборка от наших пользователей и команды «MyTea», чтобы вы могли расширить свой чайный кругозор.</p>
-      </div>
+      @include('cardDesc.html')
     </div>
   </div>
 </div>
+

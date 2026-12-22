@@ -1,6 +1,11 @@
 .credit__content{
   @include flex-all-center;
+  padding-bottom: 15px;
   &-text {
+    border: 3px solid $dividerColor;
+    border-radius: $border;
+    padding: $border;
+    background-color: $card__btnBox-color;
     max-width: 60%;
     color: $light-color;
     font-size: 26px;
