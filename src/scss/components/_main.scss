@@ -1,8 +1,5 @@
-#themes {
-  scroll-margin-top: 80px;
-}
 .main {
-  margin-top: 8%;
+  margin-top: 6%;
   @include mobile{
     margin-top: 20%;
   }
@@ -14,21 +11,33 @@
   margin: 0;
   padding-top: 15px;
   margin-bottom: 15px;
+  @include tablet {
+    margin-top: 10%
+  }
 }
 .main__content {
   @include flex-all-center;
   @include dividerSet-down;
-  gap: 15%;
+  gap: 10%;
   transition: 0.3s ease-out;
   &-img {
+    img {
+      width: 50%;
+      @include tablet {
+        width: 30%;
+      }
+      @include mobile {
+        width: 50%;
+      }
+    }
     gap: 0;
     @include flex;
     @include tablet{
-      @include flex-all-center;
+      @include flex-h-center;
     }
     @include mobile{
-      max-width: 50%;
       @include flex-all-sb;
+      flex-direction: column;
     }
     &:hover {
       transition: 0.5s ease-in;
@@ -37,13 +46,13 @@
     }
   }
   &-text {
-    max-width: 40%;
+    width: 40%;
     color: $light-color;
     font-size: 26px;
     @include tablet{
       text-wrap: wrap;
       flex: none;
-      max-width: 100%;
+      width: 100%;
       text-align: center;
     }
   }

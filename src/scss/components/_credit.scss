@@ -6,9 +6,12 @@
     border-radius: $border;
     padding: $border;
     background-color: $card__btnBox-color;
-    max-width: 60%;
+    width: 70%;
     color: $light-color;
     font-size: 26px;
     text-align: center;
+    @include tablet {
+      width: 100%;
+    }
   }
 }
