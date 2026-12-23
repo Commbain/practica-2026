@@ -1,0 +1,61 @@
+.feedback {
+  padding-block: 16px;
+  &__label {
+    color: $dark-color;
+  }
+  &__textarea {
+    width: 100%;
+    min-height: 100px;
+    resize: vertical;
+    border-radius: calc($border - 6px);
+    &::placeholder {
+      padding: 10px 0px 5px 15px;
+    }
+  }
+}
+.feedback__content {
+  border: 3px solid $dividerColor;
+  border-radius: $border;
+  padding: $border;
+  background-color: $card__first-active;
+  &-panel {
+    @include flex;
+    gap: 2rem;
+    @include mobile {
+      flex-direction: column;
+    }
+
+    &__text {
+      h2 {
+        margin: 0;
+      }
+      p {
+        max-width: 800px;
+        font-size: calc($font-size-base + 4px);
+      }
+    }
+  }
+  &-panel__form {
+    @include flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+    button {
+      border: transparent;
+      border-radius: $border;
+      background-color: $card__btnBox-color-inactive;
+      padding: calc($border - 6px);
+      align-self: flex-end;
+      cursor: pointer;
+      transition: 0.3s ease-out;
+      &:hover {
+        transition: 0.5s ease-in;
+        background-color: $card__btnBox-color-active;
+      }
+      @include mobile {
+        align-self: center;
+        width: 80%;
+      }
+    }
+  }
+}
