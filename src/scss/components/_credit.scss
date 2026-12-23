@@ -1,15 +1,18 @@
 .credit__content{
   @include flex-all-center;
+
   padding-bottom: 15px;
+
   &-text {
     border: 3px solid $dividerColor;
     border-radius: $border;
     padding: $border;
-    background-color: $card__btnBox-color-inactive;
     width: 70%;
-    color: $light-color;
     font-size: calc($font-size-base + 16px);
     text-align: center;
+    color: $light-color;
+    background-color: $card__btnBox-color-inactive;
+
     @include tablet {
       width: 100%;
     }

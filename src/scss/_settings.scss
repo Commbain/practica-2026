@@ -3,9 +3,11 @@
 *::after {
   box-sizing: border-box;
 }
+
 body {
   background-color: $bg-color;
 }
+
 .page {
   height: 100%;
   font-family: var(--font-family, sans-serif);

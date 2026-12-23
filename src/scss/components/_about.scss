@@ -1,67 +1,86 @@
 .main {
   margin-top: 6%;
+
   @include mobile{
     margin-top: 20%;
   }
 }
+
 .h1__separator {
-  color: $light-color;
-  @include flex-all-center;
-  font-weight: bold;
   margin: 0;
-  padding-top: 15px;
   margin-bottom: 15px;
+  padding-top: 15px;
+  font-weight: 700;
+  color: $light-color;
+
+  @include flex-all-center;
+
   @include tablet {
     margin-top: 10%
   }
 }
+
 .main__content {
   @include flex-all-center;
   @include dividerSet-down;
-  gap: 10%;
+
   transition: 0.3s ease-out;
+  gap: 10%;
+
   &-img {
     img {
       width: 50%;
+
       @include tablet {
         width: 30%;
       }
+
       @include mobile {
         width: 50%;
       }
     }
+
     gap: 0;
+
     @include flex;
+
     @include tablet{
       @include flex-h-center;
     }
+
     @include mobile{
       @include flex-all-sb;
+
       flex-direction: column;
     }
+
     &:hover {
-      transition: 0.5s ease-in;
-      transform: translateY(-4px);
       box-shadow: 4px;
+      transform: translateY(-4px);
+      transition: 0.5s ease-in;
     }
   }
+
   &-text {
     width: 40%;
-    color: $light-color;
     font-size: 26px;
+    color: $light-color;
+
     @include tablet{
-      text-wrap: wrap;
       flex: none;
       width: 100%;
       text-align: center;
+      text-wrap: wrap;
     }
   }
+
   @include tablet{
     display: block;
   }
 }
+
 .about {
   background-image: url('../img/main-bg 1.png');
-  background-size: 800px;
   background-position: center;
+  background-size: 800px;
 }

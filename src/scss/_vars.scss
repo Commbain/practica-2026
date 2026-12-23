@@ -4,10 +4,12 @@
   --content-width: 1170px;
   --container-offset: 5px;
   --container-width: calc(100% - 50px);
-  @media (max-width: 768px) {
+
+  @media (width <= 768px) {
     --container-width: calc(100% - 20px);
   }
 }
+
   // ЦВЕТА
   $light-color: #fff;
   $bg-color: rgb(103, 154, 94, 0.78);
@@ -25,6 +27,7 @@
   $header__color: linear-gradient(to top,rgb(103,154,94, 0.34), rgb(62, 111, 65, 1));
   $scrollbar__color: #DAB0B0;
   $dark-color: rgba(0, 0, 0, 0.7);
+
   // ШРИФТЫ
   $font-main: 'Urbanist', sans-serif;
   $font-size-base: 16px;

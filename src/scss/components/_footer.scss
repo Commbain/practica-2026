@@ -1,17 +1,21 @@
 .footer{
   position: absolute;
   padding: 5px 0;
-  min-width: 100%;
-  background-color: black;
   height: auto;
+  min-width: 100%;
+  background-color: #000;
+
   .container  {
     width: 100%;
+
     @include flex-all-sb;
   }
+
   &__text {
-    color: $light-color;
     font-size: 18px;
+    color: $light-color;
   }
+
   @include mobile{
       text-align: center;
     }
