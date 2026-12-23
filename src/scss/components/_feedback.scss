@@ -1,3 +1,4 @@
+// Секция обратной связи
 .feedback {
   padding-block: 16px;
 
@@ -17,12 +18,14 @@
   }
 }
 
+// Карточка с текстом и формой
 .feedback__content {
   border: 3px solid $dividerColor;
   border-radius: $border;
   padding: $border;
   background-color: $card__first-active;
 
+  // Текст и форма в ряд, на мобильных — друг под другом
   &-panel {
     @include flex;
 
@@ -44,6 +47,7 @@
     }
   }
 
+  // Форма: подпись, поле ввода и кнопка друг под другом
   &-panel__form {
     @include flex;
 

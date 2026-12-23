@@ -1,5 +1,6 @@
 /* stylelint-disable */
 
+// Кнопка-бургер: три полосы, при классе .burger--active превращаются в крестик
 @mixin burger {
   --burger-width: 32px;
   --burger-height: 25px;

@@ -6,11 +6,12 @@
 <body class="page__body">
   <div class="site-container" id="main">
     @include('partials/header.html')
+    <!-- Основные секции страницы -->
     <main class="main">
-      @include('partials/about.html')
-      @include('partials/themes.html')
-      @include('partials/credit.html')
-      @include('partials/feedback.html')
+      @include('partials/about.html')     <!-- Главная -->
+      @include('partials/themes.html')    <!-- Темы и описания карточек -->
+      @include('partials/credit.html')    <!-- Пока вы еще здесь -->
+      @include('partials/feedback.html')  <!-- Форма обратной связи -->
     </main>
     @include('partials/footer.html')
     <!-- @include('html/h1.html') пример include -->

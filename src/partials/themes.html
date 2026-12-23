@@ -1,7 +1,9 @@
+<!-- Секция "Темы": карточки-ссылки и раскрывающиеся описания -->
 <div class="themes">
     <div class="container container__cards">
     <h1 class="h1__separator" id="themes">Темы</h1>
     <div class="themes__content">
+      <!-- Три карточки с темами; id описаний ниже должны совпадать с href -->
       <div class="themes__content-cards">
         <div class="card card-One">
           <div class="card__text">
@@ -25,6 +27,7 @@
           <a href="#card-Three"><button class="card__btn">Читать далее →</button></a>
         </div>
       </div>
+      <!-- Полные описания тем -->
       @include('cardDesc.html')
     </div>
   </div>

@@ -1,3 +1,4 @@
+// Подвал сайта: тёмная полоса с подписями по краям
 .footer{
   position: absolute;
   padding: 5px 0;
@@ -11,6 +12,7 @@
     @include flex-all-sb;
   }
 
+  // Текст подвала
   &__text {
     font-size: 18px;
     color: $light-color;

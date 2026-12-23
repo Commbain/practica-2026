@@ -1,3 +1,4 @@
+// Глобальный сброс размеров и базовые стили страницы
 *,
 *::before,
 *::after {
@@ -22,6 +23,7 @@ body {
   font-size: 16px;
 }
 
+// Картинки не выходят за пределы родителя
 img {
   height: auto;
   max-width: 100%;
@@ -40,6 +42,7 @@ a {
   display: none !important; /* stylelint-disable-line declaration-no-important */
 }
 
+// Утилиты: сброс стилей кнопок, списков и полей ввода
 .btn-reset {
   border: none;
   padding: 0;
@@ -79,6 +82,7 @@ a {
   clip: rect(0 0 0 0);
 }
 
+// Общий контейнер с ограничением ширины
 .container {
   margin: 0 auto;
   padding: 0 var(--container-offset);
@@ -89,6 +93,7 @@ a {
   text-align: center;
 }
 
+// Блокировка прокрутки страницы (класс добавляет/убирает burger.js)
 .dis-scroll {
   left: 0;
   top: 0;

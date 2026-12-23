@@ -1,3 +1,4 @@
+// Отступ основного контента под фиксированной шапкой
 .main {
   margin-top: 6%;
 
@@ -6,6 +7,7 @@
   }
 }
 
+// Заголовок секции с линией-разделителем
 .h1__separator {
   margin: 0;
   margin-bottom: 15px;
@@ -20,6 +22,7 @@
   }
 }
 
+// Блок "картинки + текст" на главной
 .main__content {
   @include flex-all-center;
   @include dividerSet-down;
@@ -54,6 +57,7 @@
       flex-direction: column;
     }
 
+    // Лёгкое приподнимание картинок при наведении
     &:hover {
       box-shadow: 4px;
       transform: translateY(-4px);
@@ -61,6 +65,7 @@
     }
   }
 
+  // Описание проекта
   &-text {
     width: 40%;
     font-size: 26px;
@@ -79,6 +84,7 @@
   }
 }
 
+// Фон секции "Главная"
 .about {
   background-image: url('../img/main-bg 1.png');
   background-position: center;
